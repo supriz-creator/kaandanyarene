@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Senin İçin 💌</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Cormorant+Garamond:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="stars"></div>
+  <div id="hearts"></div>
+
+  <audio id="music" loop preload="auto">
+    <source src="music/kaanns.mp3" type="audio/mpeg">
+    <source src="music/muzik.wav" type="audio/wav">
+  </audio>
+  <button id="muteBtn" class="mute" aria-label="Müziği aç/kapat">🔊</button>
+
+  <!-- BAŞLANGIÇ -->
+  <section class="scene active" id="sceneStart">
+    <button id="startBtn" class="start">Dokun, sana bir şey var 💙</button>
+  </section>
+
+  <!-- 1) ZARF -->
+  <section class="scene" id="sceneEnvelope">
+    <div class="envelope" id="envelope">
+      <div class="env-back"></div>
+      <div class="paper"></div>
+      <div class="env-front"></div>
+      <div class="flap"></div>
+      <div class="seal">❤</div>
+      <div class="bus" id="bus"><span class="bus-in">🚌</span></div>
+    </div>
+    <div class="trom" id="trom"></div>
+  </section>
+
+  <!-- 2) BALON -->
+  <section class="scene" id="sceneBubble">
+    <div class="bubble"><span id="bubbleText"></span><i class="cursor"></i></div>
+  </section>
+
+  <!-- 3) FOTOĞRAFLAR -->
+  <section class="scene" id="scenePhotos">
+    <div class="polaroid" data-i="0"><div class="pic"><img alt=""><span class="ph">Fotoğraf 1<br><small>images/foto1.jpg</small></span></div><p class="cap">İlk karemiz</p></div>
+    <div class="polaroid" data-i="1"><div class="pic"><img alt=""><span class="ph">Fotoğraf 2<br><small>images/foto2.jpg</small></span></div><p class="cap">Gülüşün</p></div>
+    <div class="polaroid" data-i="2"><div class="pic"><img alt=""><span class="ph">Fotoğraf 3<br><small>images/foto3.jpg</small></span></div><p class="cap">Bizim anımız</p></div>
+    <div class="polaroid" data-i="3"><div class="pic"><img alt=""><span class="ph">Fotoğraf 4<br><small>images/foto4.jpg</small></span></div><p class="cap">Daha nicesi...</p></div>
+  </section>
+
+  <!-- 4) FİNAL: zarf tekrar açılır, mektup çıkar ve okunur -->
+  <section class="scene" id="sceneFinal">
+    <div class="envelope" id="envelope2">
+      <div class="env-back"></div>
+      <div class="paper"></div>
+      <div class="env-front"></div>
+      <div class="flap"></div>
+      <div class="seal">❤</div>
+    </div>
+    <div class="letter-card" id="letterCard">
+      <p class="final" id="finalText"></p><i class="cursor dark"></i>
+    </div>
+    <button id="replay" class="start small hidden">Baştan izle 💌</button>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
